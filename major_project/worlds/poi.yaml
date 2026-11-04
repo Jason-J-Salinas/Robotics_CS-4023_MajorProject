@@ -1,0 +1,30 @@
+pois:
+  - name: South_Wall
+    frame_id: map
+    x: 4
+    y: 14
+    theta: 0
+
+  - name: Corridor
+    frame_id: map
+    x: -6.25
+    y: 9.7
+    theta: 0
+
+  - name: Entrance
+    frame_id: map
+    x: 0.25
+    y: 1.25
+    theta: 0
+    
+  - name: Center
+    frame_id: map
+    x: 2
+    y: 8.5
+    theta: 0
+    
+  - name: Cove
+    frame_id: map
+    x: 0
+    y: 9.9
+    theta: 0

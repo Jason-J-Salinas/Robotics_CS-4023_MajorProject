@@ -1,0 +1,7 @@
+image: RPFB4v1.0.pgm
+mode: trinary
+resolution: 0.050
+origin: [-7.785, -2.098, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196
