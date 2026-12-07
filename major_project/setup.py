@@ -29,7 +29,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'poi_node = major_project.poi_node:main'
+            'poi_node = major_project.poi_node:main',
+            'robotPath = major_project.robotPath:main'
         ],
     },
 )
