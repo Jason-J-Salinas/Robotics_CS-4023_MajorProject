@@ -1,6 +1,7 @@
 import heapq
 import itertools
 import math
+import time
 
 import rclpy
 from rclpy.node import Node
@@ -160,8 +161,8 @@ class RobotNode(Node):
         goal.pose.header.stamp = self.get_clock().now().to_msg()
         goal.pose.pose.position.x = float(x)
         goal.pose.pose.position.y = float(y)
-        goal.pose.pose.orientation.z = math.sin(theta / 2.0)
-        goal.pose.pose.orientation.w = math.cos(theta / 2.0)
+        #goal.pose.pose.orientation.z = math.sin(theta / 2.0)
+        #goal.pose.pose.orientation.w = math.cos(theta / 2.0)
         return self.send_and_wait(self.nav_client, goal)
 
     def rotate_to(self, target_yaw):
@@ -226,6 +227,8 @@ def main(args=None):
                 break
 
             prev = p
+            
+            time.sleep(5)
 
     node.destroy_node()
     rclpy.shutdown()

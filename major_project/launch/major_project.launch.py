@@ -4,7 +4,6 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch_ros.substitutions import FindPackageShare
 
-# NOTE: change this to the name of YOUR project package
 PROJECT_PACKAGE = 'major_project'
 WORLD_VERSION = 'v1.0'
 
